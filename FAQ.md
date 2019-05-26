@@ -6,7 +6,7 @@ Actually, ssGSEA2.0 use the same method with GSEApy to calculate P-value, but FD
 
 ***
 
-**Q:** How to save plots using ``gseaplot``, ``barplot``, ``dotplot``,``heatmap``?  
+**Q:** How to save plots using ``gseaplot``, ``barplot``, ``dotplot``,``heatmap`` in Jupyter?  
 **A:** e.g. gseaplot(...ofname='your.plot.pdf'). That's it
 ***
 
