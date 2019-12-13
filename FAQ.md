@@ -11,8 +11,8 @@ Actually, ssGSEA2.0 use the same method with GSEApy to calculate P-value, but FD
 ***
 
 **Q3:** I want to use python 2 version of GSEApy.  
-**A:** See the docs here: https://gseapy.readthedocs.io/en/v0.9.4/index.html.
+**A:** Not recommended. I'll not fix the bugs in py2 version. But if you need, install v0.9.4 and see the docs here: https://gseapy.readthedocs.io/en/v0.9.4/index.html.
 
 
-**Q4:** What ``cutoff`` do in functions, like `enrichr()`, `dotplot`,`barplot` ?
-**A:** This argument only affects the final output figures, not the table of results.
+**Q4:** What ``cutoff`` mean in functions, like `enrichr()`, `dotplot`,`barplot` ?
+**A:** This argument control the terms (e.g FDR < 0.05) that will be shown on figures, not the result table ouput.
