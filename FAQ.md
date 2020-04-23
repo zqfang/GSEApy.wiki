@@ -33,5 +33,8 @@ APIs support dict input: ``gsea``, ``prerank``, ``ssgsea``, ``enrichr``
 ### **Q:** What ``cutoff`` mean in functions, like `enrichr()`, `dotplot`,`barplot` ?
 **A:** This argument control the terms (e.g FDR < 0.05) that will be shown on figures, not the result table output.
 
+### Q: What ``Enrichr`` ``database`` are supported?
 
+**A:** Support modEnrich (https://amp.pharm.mssm.edu/modEnrichr/) .
+Now, Human, Mouse, Fly, Yeast, Worm, Fish are all supported.
 
