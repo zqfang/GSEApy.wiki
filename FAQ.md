@@ -7,6 +7,7 @@ Actually, ssGSEA2.0 use the same method with GSEApy to calculate P-value, but FD
 ### **Q2:** I want to use ``python 2`` version of GSEApy.  
 **A:** Not recommended. Python 2 version has been abandoned since v0.9.4 (No bug fix anymore). If you need, install v0.9.4 and see the docs here: https://gseapy.readthedocs.io/en/v0.9.4/index.html.
 
+-------------
 # Inputs
 
 ### **Q:** Use custom defined ``GMT`` file input in Jupyter?
@@ -23,11 +24,10 @@ gene_sets = {
 
 APIs support dict input: ``gsea``, ``prerank``, ``ssgsea``, ``enrichr``
 
+--------------
 # Outputs
-
 ### **Q:** How to save plots using ``gseaplot``, ``barplot``, ``dotplot``,``heatmap`` in Jupyter?  
 **A:** e.g. gseaplot(..., ofname='your.plot.pdf'). That's it
-***
 
 
 ### **Q:** What ``cutoff`` mean in functions, like `enrichr()`, `dotplot`,`barplot` ?
