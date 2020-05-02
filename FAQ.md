@@ -31,7 +31,7 @@ gene_sets = {
 APIs support dict input: ``gsea``, ``prerank``, ``ssgsea``, ``enrichr``
 
 ### Q: How to use ``Yeast`` database in `gseapy.enrichr()`?
-
+Because some library names are the same in different ``Enrichr`` ``database`` , you have to set an additional augment ``organism`` when use database other than **Human**
 ```python
 gss = gseapy.get_library_name('Yeast')
 enr = gseapy.enrichr(gene_list=...,
