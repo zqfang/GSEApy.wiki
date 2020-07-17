@@ -7,7 +7,7 @@ Actually, ssGSEA2.0 use the same method with GSEApy to calculate P-value, but FD
 ### Q: What the difference between ssGSEA and Prerank
 
 
-**A: ** In short, 
+**A:** In short, 
 -  prerank is used for comparing **two group of samples** (e.g. control and treatment), where the gene ranking are defined by your custom rank method (like t-statistic, signal-to-noise, et.al).
 - ssGSEA is used for comparing individual samples to the rest of all, trying to find the gene signatures which samples shared the same (use ssGSEA when you have a lot of samples).
 
